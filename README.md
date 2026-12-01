@@ -5,8 +5,9 @@ Joguinho de faz de conta para celular, em um único arquivo HTML. Sem build e se
 ## O que dá para fazer
 
 - Criar avatares (pele, cabelo, rosto, roupas e acessórios)
-- Explorar a casa, a escola e o parque
+- Explorar 7 cenas
 - Sentar, dormir, comer e segurar brinquedos
+- Visitar casa, quarto, escola, café, parque, praia e cidade
 - Brincar com a cachorrinha shih tzu
 - Decorar os lugares e ativar o modo noite
 
