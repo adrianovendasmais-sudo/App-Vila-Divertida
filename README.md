@@ -1,6 +1,6 @@
 # Vila Faz de Conta
 
-Joguinho de faz de conta para celular, feito em um único arquivo HTML.
+Joguinho de faz de conta para celular, em um único arquivo HTML. Sem build e sem dependências.
 
 ## O que dá para fazer
 
@@ -8,20 +8,23 @@ Joguinho de faz de conta para celular, feito em um único arquivo HTML.
 - Explorar a casa, a escola e o parque
 - Sentar, dormir, comer e segurar brinquedos
 - Brincar com a cachorrinha shih tzu
-- Decorar os lugares
+- Decorar os lugares e ativar o modo noite
 
-## Como jogar
+## Rodar no computador
 
-Abra o arquivo `index.html` no navegador.
+Abra o `index.html` no navegador.
 
-## Publicar com o GitHub Pages
+## Publicar no Cloudflare Pages
 
-1. Envie `index.html` e `README.md` para o repositório.
-2. Abra **Settings > Pages**.
-3. Em **Source**, escolha **Deploy from a branch**.
-4. Selecione o branch `main`, a pasta `/ (root)` e clique em **Save**.
+1. Envie estes arquivos para um repositório no GitHub.
+2. No painel da Cloudflare, abra **Workers & Pages > Create > Pages > Connect to Git**.
+3. Escolha o repositório.
+4. Deixe **Framework preset** em *None*, **Build command** em branco e **Build output directory** como `/`.
+5. Clique em **Save and Deploy**.
+
+O endereço será parecido com `https://vila-faz-de-conta.pages.dev`.
 
 ## Observações
 
 - O progresso fica salvo apenas no navegador de quem joga.
-- A fonte é carregada do Google Fonts; sem internet, o jogo usa a fonte do aparelho.
+- A fonte vem do Google Fonts; sem internet, usa a fonte do aparelho.
